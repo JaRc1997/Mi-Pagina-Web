@@ -1,0 +1,56 @@
+# Mantiene al dia las cifras del canal en el bloque "Sobre mi" de index.html.
+#
+# Corre sola una vez al dia. Si las cifras no cambiaron, no hace commit.
+# Si la API falla, el script sale con error y tampoco hace commit: se queda
+# la cifra de ayer, que es preferible a publicar un cero.
+#
+# Necesita un secret del repo llamado YOUTUBE_API_KEY
+# (Settings > Secrets and variables > Actions > New repository secret).
+#
+# Para probarla sin esperar al dia siguiente: pestana Actions, esta workflow,
+# boton "Run workflow".
+
+name: Metricas de YouTube
+
+on:
+  schedule:
+    # 11:00 UTC = 6:00 de la manana en Colombia
+    - cron: '0 11 * * *'
+  workflow_dispatch:
+
+# Sin esto el bot no puede hacer commit en el repo.
+permissions:
+  contents: write
+
+# Si una ejecucion anterior sigue corriendo, se cancela: no tiene sentido
+# que dos pases escriban el mismo archivo.
+concurrency:
+  group: metricas-youtube
+  cancel-in-progress: true
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Leer la API de YouTube y escribir index.html
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node scripts/actualizar-metricas.mjs
+
+      - name: Subir el cambio si hubo
+        run: |
+          if git diff --quiet -- index.html; then
+            echo "Sin cambios, no hay nada que subir."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "Metricas de YouTube al dia"
+          git push

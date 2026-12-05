@@ -230,25 +230,27 @@
           <img src="assets/photo.jpg" alt="Javier Rueda - Creador de contenido tech" loading="lazy">
         </div>
         <div class="about-stats">
+          <!-- Las tres cifras con data-metrica las reescribe sola la GitHub Action
+               de .github/workflows/metricas-youtube.yml, una vez al dia, leyendo
+               la API publica de YouTube. NO las edites a mano: el proximo pase
+               las pisa. Si cambias estos atributos, actualiza tambien
+               scripts/actualizar-metricas.mjs, que los busca por nombre. -->
           <div class="stat-card">
-            <div class="stat-num">778+</div>
+            <div class="stat-num" data-metrica="suscriptores">778</div>
             <div class="stat-label">Suscriptores</div>
           </div>
           <div class="stat-card">
-            <div class="stat-num">256+</div>
+            <div class="stat-num" data-metrica="videos">256</div>
             <div class="stat-label">Videos</div>
           </div>
+          <!-- Esta si es a mano: se cambia una vez al ano. -->
           <div class="stat-card">
             <div class="stat-num">2+</div>
             <div class="stat-label">Años creando</div>
           </div>
-          <!-- El mejor mes del canal, no el promedio: 53.670 vistas en 28 dias
-               (YouTube Studio > Resumen, 3 nov 2026). Lo habitual es 29K-35,6K.
-               Se deja como record para que la cifra no quede inflada el mes que baje;
-               solo se actualiza cuando un mes supere este numero. -->
           <div class="stat-card">
-            <div class="stat-num">53,7K</div>
-            <div class="stat-label">Récord mensual</div>
+            <div class="stat-num" data-metrica="vistas">—</div>
+            <div class="stat-label">Vistas totales</div>
           </div>
         </div>
       </div>
