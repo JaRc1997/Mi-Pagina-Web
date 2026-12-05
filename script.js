@@ -242,7 +242,7 @@ const PRODUCTOS = [
     imagen: "assets/productos/prod-13.jpg",
     nombre: "Barra de luz KEMIGLEAM DT02-1P",
     cat: "video",
-    desc: "Lámpara que se monta sobre el monitor e ilumina el escritorio sin reflejar en la pantalla. Protección ocular para trabajar o estudiar de noche.",
+    desc: "Lámpara que se monta sobre el monitor e ilumina el escritorio sin reflejar en la pantalla. Trae control remoto inalámbrico y protege la vista al trabajar o estudiar de noche.",
     precio: "",
     link: "https://s.click.aliexpress.com/e/_c3iIBabX",
     emoji: "💡",
