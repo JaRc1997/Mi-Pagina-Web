@@ -123,7 +123,7 @@ const PRODUCTOS = [
     cat: "accesorios",
     desc: "Juego de Destornilladores 115 en 1, Herramientas Multifuncionales para Desmontar y Reparar Computadoras, Teléfonos Móviles, Relojes y Relojes de Pulsera, Juego de Herramientas en Caja",
     precio: "",
-    link: "https://s.click.aliexpress.com/e/_c3Cig7hb",
+    link: "https://s.click.aliexpress.com/e/_c4n35YAd",
     emoji: "🎧",
     badge: "Nuevo"
   },
@@ -244,7 +244,7 @@ const PRODUCTOS = [
     cat: "video",
     desc: "Barra de luz para monitor con control táctil e inalámbrico, protección ocular, antideslumbrante y 300-1000 Lux.",
     precio: "",
-    link: "https://s.click.aliexpress.com/e/_c4XMwJq9",
+    link: "https://s.click.aliexpress.com/e/_c3iIBabX",
     emoji: "💡",
     badge: ""
   },
@@ -264,7 +264,7 @@ const PRODUCTOS = [
     cat: "accesorios",
     desc: "Lector de tarjetas todo en uno USB 3.1 a 5 Gbps. Ranuras dual TF/SD/SIM/USB-C para laptop y smartphone.",
     precio: "",
-    link: "https://s.click.aliexpress.com/e/_c35pDYIh",
+    link: "https://s.click.aliexpress.com/e/_c3S6fckp",
     emoji: "💾",
     badge: ""
   },
@@ -334,7 +334,7 @@ const PRODUCTOS = [
     cat: "movil",
     desc: "Pantalla de monitor selfie con montaje magnético inalámbrico, WiFi y Bluetooth. Usa la cámara trasera para mejores selfies y streams.",
     precio: "",
-    link: "https://s.click.aliexpress.com/e/_c3ywmYs9",
+    link: "https://s.click.aliexpress.com/e/_c3CAUqrX",
     emoji: "📱",
     badge: ""
   },
