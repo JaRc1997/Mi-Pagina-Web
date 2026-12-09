@@ -1929,8 +1929,12 @@ a.trabajo-card:hover .trabajo-cta { gap: 0.6rem; }
   flex-wrap: nowrap;
   align-items: stretch;
   gap: 1.5rem;
-  /* Da para tres tiles de 260 px sin deslizar (260x3 + 2 huecos). */
-  max-width: 840px;
+  /* Da para cuatro tiles en una sola linea:
+     4 x 260 de tile + 3 x 24 de hueco + 8 de relleno lateral = 1120.
+     La fila va siempre horizontal: al sumar un cliente hay que subir este
+     ancho 284 px mas, o el logo nuevo se sale de la vista y solo aparece
+     arrastrando la fila. */
+  max-width: 1132px;
   margin: 0 auto;
   overflow-x: auto;
   /* deja aire para la elevacion y la sombra del hover, que si no se recortan */
