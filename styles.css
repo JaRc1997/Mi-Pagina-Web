@@ -2974,16 +2974,18 @@ a.marca-logo { text-decoration: none; cursor: pointer; }
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 0.7rem;
-  margin-bottom: 1.6rem;
+  gap: 0.9rem;
+  margin-bottom: 2rem;
 }
 .resena-nota {
   font-family: var(--font-head);
-  font-size: 1.6rem;
+  font-size: 2.6rem;
   font-weight: 700;
   color: var(--text);
   line-height: 1;
 }
+/* Las estrellas de la cabecera van mas grandes que las de cada tarjeta. */
+.resenas-cabecera .resena-estrellas { font-size: 1.4rem; gap: 0.15rem; }
 .resena-estrellas {
   display: inline-flex;
   gap: 0.1rem;
@@ -2991,19 +2993,19 @@ a.marca-logo { text-decoration: none; cursor: pointer; }
   font-size: 0.95rem;
   line-height: 1;
 }
-.resenas-conteo { color: var(--muted); font-size: 0.85rem; }
+.resenas-conteo { color: var(--text); font-size: 1.05rem; }
 .resenas-ver {
-  margin-left: 0.3rem;
-  padding: 0.4rem 0.9rem;
-  border: 1px solid var(--border);
+  margin-left: 0.4rem;
+  padding: 0.55rem 1.1rem;
+  border: 1px solid rgba(200, 255, 0, 0.35);
   border-radius: 999px;
-  color: var(--muted);
+  color: var(--accent);
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   text-decoration: none;
   transition: color 0.2s, border-color 0.2s;
 }
-.resenas-ver:hover { color: var(--accent); border-color: rgba(200, 255, 0, 0.35); }
+.resenas-ver:hover { background: rgba(200, 255, 0, 0.08); border-color: var(--accent); }
 
 /* Desfile continuo de resenas. El JS clona las tarjetas hasta llenar la
    pantalla y duplica el bloque, asi el punto de reinicio no se nota. Se
@@ -3093,7 +3095,10 @@ a.marca-logo { text-decoration: none; cursor: pointer; }
 
 @media (max-width: 760px) {
   .resena-card { flex-basis: 280px; max-width: 280px; }
-  .resenas-cabecera { gap: 0.5rem; }
+  .resenas-cabecera { gap: 0.6rem; }
+  .resena-nota { font-size: 2.1rem; }
+  .resenas-cabecera .resena-estrellas { font-size: 1.2rem; }
+  .resenas-conteo { font-size: 0.95rem; }
   .resenas-ver { margin-left: 0; }
   .resena-card { padding: 1.3rem; }
 }
