@@ -599,7 +599,9 @@ section { position: relative; padding: 5rem 4rem; z-index: 1; }
 }
 .yt-featured-info p { color: var(--muted); font-size: 0.87rem; line-height: 1.7; }
 
-.yt-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+/* Cuatro columnas en escritorio: con cuatro videos, a tres quedaba uno solo
+   colgando en la segunda fila. En tablet pasa a 2x2 y en movil a una. */
+.yt-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
 .yt-card {
   background: var(--card);
   border: 1px solid var(--border);

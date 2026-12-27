@@ -119,12 +119,12 @@ const PRODUCTOS = [
   },
   {
     imagen: "assets/productos/prod-01.jpg",
-    nombre: "Herramientas Multifuncionales",
+    nombre: "Destornilladores de precisión 115 en 1",
     cat: "accesorios",
-    desc: "Juego de destornilladores 130 en 1 con puntas magnéticas de precisión. Para desarmar y reparar computadores, celulares, relojes y consolas.",
+    desc: "Kit de puntas magnéticas con eje flexible. Para desarmar y reparar portátiles, celulares y otros equipos electrónicos.",
     precio: "",
-    link: "https://s.click.aliexpress.com/e/_c4n35YAd",
-    emoji: "🎧",
+    link: "https://s.click.aliexpress.com/e/_c30YKmhw",
+    emoji: "🔧",
     badge: "Nuevo"
   },
   {
@@ -254,7 +254,7 @@ const PRODUCTOS = [
     cat: "video",
     desc: "Barra de luz LED RGB de mano, 2500-9000K, tubo magnético portátil para fotografía, video y Vlog.",
     precio: "",
-    link: "https://s.click.aliexpress.com/e/_c3Tdh4vB",
+    link: "https://s.click.aliexpress.com/e/_c3iWeqD6",
     emoji: "🌈",
     badge: ""
   },
